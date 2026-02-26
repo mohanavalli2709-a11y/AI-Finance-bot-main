@@ -1,4 +1,5 @@
 #  AI-Powered Stock Comparison Tool
+Live Demo: https://ai-finance-cb.streamlit.app/
 
 ## Overview
 The AI Stock Comparison Tool is a financial analysis platform designed to consolidate stock-related data into a single interface, providing investors with a seamless and efficient way to compare multiple stocks. By integrating real-time stock market data, fundamental analysis, and interactive visualizations, this tool enables data-driven investment decision-making. 
